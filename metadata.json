@@ -1,0 +1,6 @@
+{
+  "name": "DHARTI CRICKET CLUB",
+  "description": "Official B-Level Cricket Tournament Registration App for Dharti Cricket Club, Jhampir (All Jhampir Level).",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
